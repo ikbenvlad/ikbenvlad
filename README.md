@@ -1,7 +1,7 @@
 ### Hey, I'm Vlad.
 I'm a Fullstack- and Game Developer. I have a few notable projects, but honestly I keep switching between new projects. 
 
-Mostly: **Unity / C#**, **Unreal Engine 5 / C++**, **TypeScript / React**, **Rust**, **Python**, and **Kotlin**.
+I mostly work with: **Unity / C#**, **Laravel / PHP**, **MySQL**, **Rust** 
 
 ---
 
