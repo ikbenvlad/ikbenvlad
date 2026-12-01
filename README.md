@@ -19,7 +19,7 @@ More projects TBA
 
 ---
 
-#### stack
+#### Stack
 
 ![C#](https://img.shields.io/badge/C%23-111?style=flat-square&logo=dotnet&logoColor=white) 
 ![C++](https://img.shields.io/badge/C%2B%2B-111?style=flat-square&logo=cplusplus&logoColor=white) 
