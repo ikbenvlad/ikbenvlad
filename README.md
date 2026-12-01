@@ -14,7 +14,7 @@ I mostly work with: **Unity / C#**, **Laravel / PHP**, **MySQL**, **Rust**
 | [Portfolio](https://ikbenvlad.github.io/Portfolio)                 | My portfolio. Who I am, what I'm working or have worked on, and where to reach me.                  |
 
 Projects that I'm working on in private:
-- A rust rewrite of SunkenInTime's Minecraft [diorama mod](https://github.com/SunkenInTime/diorama) for the [Horizon launcher](https://playhorizon.dev/)
+- A rust rewrite of SunkenInTime's Minecraft [diorama mod](https://github.com/SunkenInTime/diorama) for the [Horizon launcher](https://playhorizon.dev/).
 More projects TBA
 
 ---
