@@ -21,14 +21,14 @@ More projects TBA
 
 #### stack
 
-![C#](https://img.shields.io/badge/C%23-111?style=flat-square&logo=dotnet&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-111?style=flat-square&logo=cplusplus&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-111?style=flat-square&logo=unity&logoColor=white)
-![React](https://img.shields.io/badge/React-111?style=flat-square&logo=react&logoColor=61DAFB)
-![Rust](https://img.shields.io/badge/Rust-111?style=flat-square&logo=rust&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-111?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-111?style=flat-square&logo=laravel&logoColor=FF2D20)
-![MySQL](https://img.shields.io/badge/MySQL-111?style=flat-square&logo=mysql&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-111?style=flat-square&logo=dotnet&logoColor=white) 
+![C++](https://img.shields.io/badge/C%2B%2B-111?style=flat-square&logo=cplusplus&logoColor=white) 
+![Unity](https://img.shields.io/badge/Unity-111?style=flat-square&logo=unity&logoColor=white) 
+![React](https://img.shields.io/badge/React-111?style=flat-square&logo=react&logoColor=61DAFB) 
+![Rust](https://img.shields.io/badge/Rust-111?style=flat-square&logo=rust&logoColor=white) 
+![PHP](https://img.shields.io/badge/PHP-111?style=flat-square&logo=php&logoColor=white) 
+![Laravel](https://img.shields.io/badge/Laravel-111?style=flat-square&logo=laravel&logoColor=FF2D20) 
+![MySQL](https://img.shields.io/badge/MySQL-111?style=flat-square&logo=mysql&logoColor=white) 
 
 ---
 
