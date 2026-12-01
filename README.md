@@ -10,7 +10,7 @@ I mostly work with: **Unity / C#**, **Laravel / PHP**, **MySQL**, **Rust**
 |                                                                    |                                                                                                     |
 | ------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------- |
 | [Oto](https://github.com/TREYX77/Oto)                              | Calm desktop + Android music player using Tauri 2, React and Rust. (Not Finished / In Development). |
-| [Quantum Vault]([https:](https://github.com/TREYX77/QuantumVault)) | A four-person 3D Puzzle game made in Unity using scrum. Made for my college thesis.                 |
+| [Quantum Vault](https://github.com/TREYX77/QuantumVault) | A four-person 3D Puzzle game made in Unity using scrum. Made for my college thesis.                 |
 | [Portfolio](https://ikbenvlad.github.io/Portfolio)                 | My portfolio. Who I am, what I'm working or have worked on, and where to reach me.                  |
 
 Projects that I'm working on in private:
